@@ -53,7 +53,7 @@ class ContactCard extends StatelessWidget {
                     const Icon(Icons.phone, color: AppColors.darkBlue),
                     Expanded(
                       child: Text(
-                        "+2${contact.phone}",
+                        contact.phone.startsWith('+') ? contact.phone : "+2${contact.phone}",
                         style: const TextStyle(
                           fontWeight: FontWeight.w500,
                           fontSize: 10,

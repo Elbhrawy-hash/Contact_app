@@ -79,9 +79,9 @@ class _HomeScreenState extends State<HomeScreen> {
     });
   }
   void _deleteLast(){
-    contactList.removeLast();
+    if (contactList.isEmpty) return;
     setState(() {
-
+      contactList.removeLast();
     });
   }
   void _openButtonSheet(){
